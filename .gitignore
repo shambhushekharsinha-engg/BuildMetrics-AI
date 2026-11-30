@@ -1,27 +1,93 @@
+# Python
 __pycache__/
-*.pyc
-*.db
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
 .env
-walkthrough.md
+.envs/
 
-# Test artifacts
-test_buildmetrics.db
-test.db
-*.db
+# Environment variables (keep .env.example, never .env)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing & coverage
+.pytest_cache/
 .coverage
-coverage.xml
 htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
 
-# Monitoring data
-monitoring/data/
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
 
-# Documentation & research paper binaries
-BUILDMATRIX-AI_Complete_Project_Documentation.pdf
-BuildMetrics_AI_Research_Paper_Final_v2.docx
+# Logs
+*.log
+logs/
 
-# Temp test & debug logs
-*.png
-ec2_log.json
+# Binaries & large model files
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+
+# Media & archives
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.rar
+
+# Scratch & temp
 scratch/
+tmp/
+temp/
+AGENTS.md
 
+# Docker
+*.env.docker
 
+# AWS
+.aws/
+*.pem
